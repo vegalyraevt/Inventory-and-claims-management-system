@@ -1,0 +1,3 @@
+# Create a simple icon placeholder
+# For a real icon, you would need a .ico file
+# For now, we'll build without the icon parameter

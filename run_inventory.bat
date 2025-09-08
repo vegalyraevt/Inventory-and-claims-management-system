@@ -1,0 +1,3 @@
+@echo off
+echo Starting Inventory Manager...
+start "" "dist\InventoryManager.exe"
