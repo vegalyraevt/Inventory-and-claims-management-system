@@ -166,6 +166,18 @@ Human oversight and testing ensured all functionality works as intended for real
 
 This project is open source and available under the MIT License.
 
+## Bugs
+
+- Currently it has a few issues with moving items between lists in some scenarios. I plan to fox this soon. For now dont add items to the repairs or disposal sections.
+- A few boxes dont sjow everything on screen when opening unless made fullscreen. I plan to rework the wondo scaling soon.
+- When adding a image to an item the main window moves in front of the item widow requiring you to tab back over into it. Looking into this.
+
+## Planned updates
+
+- Auto assigned numbering for items.
+- Adding multiple images at once.
+- Adding a inbuilt quantity system to ewch item.
+
 ## Support
 
 For issues and questions, please create an issue in the GitHub repository.
